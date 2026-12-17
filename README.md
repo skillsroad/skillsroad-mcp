@@ -111,7 +111,7 @@ This repository hosts the public MCP server manifest (`server.json`) and connect
 - **Website:** https://skillsroad.app
 - **Official Channel:** https://skillsroad.app/@skillsroad
 - **Support:** support@skillsroad.app
-- **License:** [MIT](./LICENSE)
+- **License:** [MIT](./LICENSE) *(Applies strictly to this documentation and manifest repository. The hosted Skills Road platform, backend services, and proprietary catalog features remain closed-source and all rights reserved.)*
 
 ---
 
