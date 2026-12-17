@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.skillsroad/skillsroad-mcp",
+  "title": "Skills Road",
+  "description": "Portable AI skills library and private Evolution Vault over remote MCP for Claude, ChatGPT & more.",
+  "version": "1.0.28",
+  "websiteUrl": "https://skillsroad.app",
+  "repository": {
+    "url": "https://github.com/skillsroad/skillsroad-mcp",
+    "source": "github",
+    "id": "1501255500"
+  },
+  "icons": [
+    {
+      "src": "https://skillsroad.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://skillsroad.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://skillsroad.app/mcp"
+    }
+  ]
+}
